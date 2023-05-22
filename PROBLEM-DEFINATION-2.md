@@ -3,7 +3,7 @@ The model should be portable and working ,size of the model is 3*3 feet. The cos
 
 |Sl.No|Fuctions from User Perspective|Functions from Designer Prespective|
 |-----|------------------------------|-----------------------------------|
-|1|All planents should be visible|The model should be of low cost|
+|1|All planents should be visible|The model should be a low cost|
 |2|All the planents should rotate|The model should be portable|
 |3|It should be working|What kind of material should be used|
 |4|Moon,Lunar Ecllipse should be visible|Size of the model|
