@@ -1,4 +1,4 @@
-PROBLEM DEFINATION: 
+## PROBLEM DEFINATION: 
 The model should be portable and working ,size of the model is 3*3 feet. The cost of the model is Rs.3500.In model plastic and fibre material is used .The number of planents in the system is 8 ,moon,lunar eclipse are the requirements in solar system.
 
 |Sl.No|Fuctions from User Perspective|Functions from Designer Prespective|
