@@ -14,6 +14,6 @@ NEED STATEMENT : SOLAR SYSTEM
 |9|What all should be displayed in the model?|The distance between the planent,rotations of the planent|Function|
 |10|What is the shape of the planents?|ellipse|Objective|
 |11|Wheather pluto is considered in solar system?|No|Objective|
-|12|How should be planents arranged?|Sun should be on left side and other planents should be arranged in the order|Function|
+|12|How should be planents arranged?|Sun should be in the centre and other planents should be arranged in the order|Function|
 |13|Wheather the rings of large 4 planents will be visible?|Yes,they will be visible|Objective|
 
