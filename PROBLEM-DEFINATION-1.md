@@ -3,7 +3,7 @@ NEED STATEMENT : SOLAR SYSTEM
 
 |Sl.no|Questions|Answers|Objective/Functions/Constraint|
 |-----|---------|-------|------------------------------|
-|1|How should be the model?| The model should be portable. | Function |
+|1|How should be the model?| The model should be portable. | function |
 |2|What is the size of the model?| Size of the model 3*3 feet. | Constraint |
 |3|What will the cost of the model?| The cost of the model Rs.3500 | Constraint |
 |4|What kind of material should be used?| Plastic and fiber. | Objective |
