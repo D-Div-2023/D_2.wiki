@@ -1,3 +1,6 @@
+NEED STATEMENT : SOLAR SYSTEM
+1.1 QUESTIONS AND ANSWERS.
+
 |Sl.no|Questions|Answers|Objective/Functions/Constraint|
 |-----|---------|-------|------------------------------|
 |1|How should be the model?|The model should be portable|Function|
