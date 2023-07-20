@@ -1,8 +1,9 @@
 
-Consumable | Specification | Quantity | Total Weight (kg) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ)
--- | -- | -- | -- | -- | -- |
+Consumable | Specification | Quantity | 
+|-- | -- | -- | 
 |Aluminum rods| Length = 23cm | 8 |
- |----|Diameter = 6mm||              |acrylic sheets|
+ |----|Diameter = 6mm||  
+            |acrylic sheets|
 |Gear 1 |
 |Gear 2 |
 |Gear 3 |
